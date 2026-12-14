@@ -103,7 +103,7 @@
     #Welcome {
       position: relative;
       z-index: 2;
-      background-color: rgb(0, 47, 164);
+      background-color: rgb(0, 33, 115);
       font-size: 33px;
       border:6px dashed rgb(74, 74, 253);
       border-radius: 20px;
@@ -154,6 +154,28 @@
     #link:hover {
       color:yellow;
     }
+    #link-border {
+           border: 6px groove red;
+      background-color: green;
+      padding: 2px 15px;
+      padding-bottom: 15px;
+      background-image: url(mhm.png);
+      image-rendering: pixelated;
+      border-radius: 10px;
+    }
+    #link-border a:nth-of-type(2) {
+      color:yellow;
+    }
+    #link-border a:nth-of-type(2):hover {
+      color:purple;
+    }
+    #marquee {
+      color:aqua;
+      background-color: transparent;
+      font-family: 'Minecraft' , monospace;
+      font-size: 60px;
+      text-shadow: 3px 3px 0px #000000
+    }
   </style>
 </head>
 <body>
@@ -177,6 +199,11 @@
     <img src="Mothsei.png" class="art-ralsei cool-frame">
     <img src="Ralsei!.png" class="art-fartsei cooler-frame">
   </div>
-  <a href="https://nerds.monster/" target="_blank"><h2 id="link">nerds ;3</h2></a>
+  <div id="link-border">
+    <a href="https://nerds.monster/Ralsei/prev" id="link"><h2">&lt;-- prev</h2></a>
+    <a href="https://nerds.monster/" id="link"><h2">nerd ;3</h2></a>
+    <a href=" https://nerds.monster/Ralsei/next" id="link"><h2">next --&gt;</h2></a>
+  </div>
+   <marquee behaviour="scroll" direction="left" scrollamount="6" id="marquee">Hello hi</marquee>
 </body>
 </html>
